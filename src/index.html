@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050608">
+<meta name="description" content="短編アドベンチャー">
+<title>ただいま。</title>
+<link rel="icon" href="data:,">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="stage" class="stage">
+  <div id="plates" class="plates" aria-hidden="true"></div>
+  <canvas id="rain" class="rain" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div id="grain" class="grain" aria-hidden="true"></div>
+  <div id="bars" class="bars" aria-hidden="true"><i class="bar t"></i><i class="bar b"></i></div>
+  <div id="super" class="super" aria-hidden="true"></div>
+  <div id="compare" class="compare" hidden></div>
+
+  <header id="topbar" class="topbar" hidden>
+    <div class="tb-left"><span id="tb-place" class="tb-place"></span></div>
+    <div class="tb-right">
+      <span id="tb-scene">
+        <button type="button" class="ghost" id="btn-skip" data-act="skip" aria-pressed="false" title="既読の文章を飛ばす（Ctrl）">既読スキップ</button>
+        <button type="button" class="ghost" data-act="log" title="ログ（L）">ログ</button>
+        <button type="button" class="ghost" data-act="notebook" title="手帳（N）">手帳</button>
+      </span>
+      <button type="button" class="ghost" data-act="settings" title="設定（Esc）">設定</button>
+    </div>
+  </header>
+  <div id="callui" class="callui" hidden aria-live="off"></div>
+
+  <main id="view" class="view"></main>
+
+  <section id="textbox" class="textbox" hidden aria-label="本文">
+    <div class="tb-inner">
+      <span id="readmark" class="read-mark">既読</span>
+      <span class="diff-tag">あの日と違う</span>
+      <div id="speaker" class="speaker"></div>
+      <p id="line" class="line"></p>
+      <span id="adv" class="adv" aria-hidden="true"></span>
+    </div>
+  </section>
+  <section id="choices" class="choices" hidden></section>
+  <div id="card" class="card" hidden></div>
+  <div id="memo" class="memo" hidden></div>
+  <div id="phonecard" class="phonecard" hidden></div>
+  <div id="fx" class="fx" aria-hidden="true"></div>
+  <div id="years" class="years" aria-hidden="true"></div>
+  <div id="overlay" class="overlay" hidden></div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+</div>
+<noscript><p style="color:#eee;padding:2em">このゲームを遊ぶには JavaScript を有効にしてください。</p></noscript>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>
